@@ -1,5 +1,3 @@
-[readme_cyber_autoflash_platform (1).md](https://github.com/user-attachments/files/35552700/readme_cyber_autoflash_platform.1.md)
-<div align="center">
 
 # TRẦN TIÊN · CYBER AUTOFLASH PLATFORM v5.0
 
